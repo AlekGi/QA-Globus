@@ -1,4 +1,4 @@
-package org.task14.task3;
+package org.homework.task14.task3;
 
 /**
  * Задача 3:
