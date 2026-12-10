@@ -1,9 +1,12 @@
-package org.lesson;
+package org.lesson091226;
 
-public class Lamborgini extends AllCars{
+public class Lamborgini extends Car {
 
-    public Lamborgini(String name, String color, int year, String model, int speed) {
+    int price;
+
+    public Lamborgini(String name, String color, int year, String model, int speed,  int price) {
         super(name, color, year, model, speed);
+        this.price = price;
     }
 
     @Override

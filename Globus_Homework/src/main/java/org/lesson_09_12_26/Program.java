@@ -1,4 +1,4 @@
-package org.lesson;
+package org.lesson091226;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,7 +12,7 @@ public class Program {
         colours.add("blue");
 
 
-        Lamborgini car = new Lamborgini("Ламборджини", colours.get(0), 2015, "Диабло", 330);
+        Lamborgini car = new Lamborgini("Ламборджини", colours.get(0), 2015, "Диабло", 330, 25000);
 
         System.out.println(car);
     }

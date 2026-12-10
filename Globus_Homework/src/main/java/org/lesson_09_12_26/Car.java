@@ -1,6 +1,6 @@
 package org.lesson091226;
 
-public abstract class AllCars {
+public abstract class Car {
 
     String name;
     String color;
@@ -8,7 +8,7 @@ public abstract class AllCars {
     String model;
     int speed;
 
-    public AllCars(String name, String color, int year, String model, int speed) {
+    public Car(String name, String color, int year, String model, int speed) {
         this.name = name;
         this.color = color;
         this.year = year;
