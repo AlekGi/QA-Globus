@@ -1,4 +1,4 @@
-package org.lesson_14_12_26.bank.bankAcc;
+package org.lesson.lesson_14_12_26.bank.bankAcc;
 
 public class BankAccount {
 

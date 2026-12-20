@@ -1,4 +1,4 @@
-package org.lesson_09_12_26;
+package org.lesson.lesson_09_12_26;
 
 public abstract class Car {
 

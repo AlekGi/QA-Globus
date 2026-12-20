@@ -1,4 +1,4 @@
-package org.lesson_14_12_26.animals.animals;
+package org.lesson.lesson_14_12_26.animals.animals;
 
 public class Animal{
     protected String name;

@@ -1,6 +1,6 @@
-package org.lesson_14_12_26.bank.program;
+package org.lesson.lesson_14_12_26.bank.program;
 
-import org.lesson_14_12_26.bank.bankAcc.BankAccount;
+import org.lesson.lesson_14_12_26.bank.bankAcc.BankAccount;
 
 public class Program {
     public static void main(String[] args) {

@@ -1,6 +1,6 @@
-package org.lesson_14_12_26.animals.dogs;
+package org.lesson.lesson_14_12_26.animals.dogs;
 
-import org.lesson_14_12_26.animals.animals.Animal;
+import org.lesson.lesson_14_12_26.animals.animals.Animal;
 
 public class Dog extends Animal{
 
